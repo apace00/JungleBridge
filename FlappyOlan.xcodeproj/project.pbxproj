@@ -1,0 +1,33 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		0001000000000000 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1540; TargetAttributes = {};}; buildConfigurationList = 0001000100000000; classPrefix = ""; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base,); mainGroup = 0001000200000000; productRefGroup = 0001000300000000; projectDirPath = ""; projectRoot = ""; targets = (0001000400000000,);};
+		0001000100000000 = {isa = XCConfigurationList; buildConfigurations = (0001000500000000, 0001000600000000,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		0001000200000000 = {isa = PBXGroup; children = (0001000700000000, 0001000800000000, 0001000900000000, 0001000A00000000, 0001000B00000000,); sourceTree = "<group>";};
+		0001000300000000 = {isa = PBXGroup; children = (0001000C00000000,); name = Products; sourceTree = "<group>";};
+		0001000400000000 = {isa = PBXNativeTarget; buildConfigurationList = 0001000D00000000; buildPhases = (0001000E00000000, 0001000F00000000, 0001001000000000,); buildRules = (); dependencies = (); name = FlappyOlan; productInstallPath = "$(LOCAL_LIBRARY_DIR)/Bundles"; productName = FlappyOlan; productReference = 0001000C00000000; productType = "com.apple.product-type.bundle.ui-framework";};
+		0001000500000000 = {isa = XCBuildConfiguration; buildSettings = {DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_OPTIMIZATION_LEVEL = 0; OTHER_CFLAGS = "-DDEBUG=1"; PROVISIONING_PROFILE_SPECIFIER = ""; SWIFT_OPTIMIZATION_LEVEL = "-Onone";};};
+		0001000600000000 = {isa = XCBuildConfiguration; buildSettings = {DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; GCC_OPTIMIZATION_LEVEL = 3; SWIFT_OPTIMIZATION_LEVEL = "-O";};};
+		0001000700000000 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>";};
+		0001000800000000 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>";};
+		0001000900000000 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>";};
+		0001000A00000000 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>";};
+		0001000B00000000 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>";};
+		0001000C00000000 = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FlappyOlan.app; sourceTree = BUILT_PRODUCTS_DIR;};
+		0001000D00000000 = {isa = XCConfigurationList; buildConfigurations = (0001001100000000, 0001001200000000,); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release;};
+		0001000E00000000 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (0001001300000000, 0001001400000000, 0001001500000000, 0001001600000000,); runOnlyForDeploymentPostprocessing = 0;};
+		0001000F00000000 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		0001001000000000 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0;};
+		0001001100000000 = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2";};};
+		0001001200000000 = {isa = XCBuildConfiguration; buildSettings = {CODE_SIGN_STYLE = Automatic; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "1,2";};};
+		0001001300000000 = {isa = PBXBuildFile; fileRef = 0001000700000000; };
+		0001001400000000 = {isa = PBXBuildFile; fileRef = 0001000800000000; };
+		0001001500000000 = {isa = PBXBuildFile; fileRef = 0001000900000000; };
+		0001001600000000 = {isa = PBXBuildFile; fileRef = 0001000A00000000; };
+	};
+	rootObject = 0001000000000000;
+}

@@ -1,0 +1,33 @@
+# Xcode
+build/
+*.pbxuser
+*.xcworkspace
+xcuserdata/
+DerivedData/
+.DS_Store
+*.swiftpm
+*.xcconfig
+
+# Swift Package Manager
+.build/
+*.resolved
+
+# CocoaPods
+Pods/
+Podfile.lock
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Build artifacts
+*.ipa
+*.app
+*.dSYM
+
+# Local environment
+.env.local
+.env.*.local
